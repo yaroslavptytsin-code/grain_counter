@@ -1,5 +1,7 @@
 """
 Grain Counter - Core Computer Vision Module
+Copyright (c) 2025 Grain Counter Research Application. All rights reserved.
+
 Uses traditional image processing with OpenCV for accurate grain counting
 Supports both white and black backgrounds with automatic detection
 """

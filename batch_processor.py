@@ -1,5 +1,7 @@
 """
 Batch Processor for Grain Counter
+Copyright (c) 2025 Grain Counter Research Application. All rights reserved.
+
 Process multiple images and export results to CSV
 """
 

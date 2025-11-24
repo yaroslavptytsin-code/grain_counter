@@ -54,6 +54,11 @@ tmp/
 # Config files (can be added back selectively)
 # configs/*.json
 
+# User credentials and authentication data (NEVER COMMIT!)
+users.json
+*.credentials
+.auth_*
+
 # Testing
 .coverage
 htmlcov/

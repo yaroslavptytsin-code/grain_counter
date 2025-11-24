@@ -1,5 +1,7 @@
 """
 Configuration Presets for Different Grain Types
+Copyright (c) 2025 Grain Counter Research Application. All rights reserved.
+
 Pre-tuned parameters for optimal counting of various grain types
 """
 

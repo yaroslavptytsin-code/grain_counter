@@ -1,5 +1,7 @@
 """
 Repeated Measurements Tool for Grain Counter
+Copyright (c) 2025 Grain Counter Research Application. All rights reserved.
+
 Supports measuring the same sample 3-5 times and calculating average values
 Following proper scientific measurement protocols
 """
